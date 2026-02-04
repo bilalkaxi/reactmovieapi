@@ -1,0 +1,21 @@
+#root {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.search-form{
+  background-color: palegreen;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin : 3px;
+  padding: 3px;
+  gap: 20px;
+}
+.search-form > input,button {
+  background-color: greenyellow;
+  padding: 8px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 0px black;
+}
